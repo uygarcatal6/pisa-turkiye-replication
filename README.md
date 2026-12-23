@@ -41,6 +41,20 @@ For anonymity, comments and notes in this copy were edited: the author's name, l
 most review notes were removed. Code logic and data values are unchanged, except for the hard-coded root and temp folders,
 which now resolve relative to the repository. SHA-256 values quoted in the notes refer to the unedited originals.
 
+## Additions of December 2026: how much inflation can the audit detect?
+
+| Path | What |
+| :--- | :--- |
+| `analysis/ONBELIRLEME_DENETIM_SINIRLARI_2026-12-23.md` | Plan of these analyses, blocks A to G (in Turkish). Blocks were added one at a time; the choices of each were fixed in writing before it was run, with the results of the earlier blocks known. |
+| `analysis/71_…` to `analysis/76_…` | Injection test and thresholds (71), fixed sets and genuine gains (71b), figures (72), checks of the transfer slope, of the flagging rule, and of the 2012 comparison with Shanghai included (73), checks against published means (74), bootstrap intervals of the thresholds (75, 75b), and two checks added after a recomputation with separate code (76). |
+| `analysis/RESULTS_DENETIM_SINIRLARI.md` | Summary of the results (in Turkish). |
+| `data/derived/audit_limits/` | Output of these scripts. |
+| `data/derived/cache/e1_boot_inputs_2015.csv`, `…_2025.csv` | Country means, standard errors, and error correlations read by script 71. |
+
+Scripts 71, 71b, 72, 73, 75, 75b, and 76 need only the files in this repository; run them in the order 71, 71b, 73, 75, 75b, 76, 72
+(script 75 with `--B 10000`, about 10 minutes on eight cores; script 72 takes an output folder as its argument).
+Script 74 also needs the OECD's public-use files of 2012.
+
 ## Small cells
 
 Tables that report counts or estimates for school-type strata with fewer than five sampled schools are not

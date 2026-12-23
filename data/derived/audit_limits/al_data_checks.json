@@ -1,0 +1,71 @@
+{
+ "ps2003": {
+  "n": 36,
+  "equal_after_rounding": 34,
+  "exceptions": {
+   "GRC": {
+    "computed": 448.47,
+    "published": 449
+   },
+   "ITA": {
+    "computed": 469.48,
+    "published": 470
+   }
+  },
+  "max_abs_diff": 0.532,
+  "se_max_abs_diff": 0.048
+ },
+ "core2003": {
+  "n": 36,
+  "max_abs_diff": 0.0003
+ },
+ "ps2012": {
+  "n": 41,
+  "equal_after_rounding": 40,
+  "exceptions": {
+   "BRA": {
+    "computed": 424.97,
+    "published": 428
+   }
+  }
+ },
+ "core2012": {
+  "n": 40,
+  "equal_within_0_01": 37,
+  "no_published_core": [
+   "RUS"
+  ],
+  "exceptions": {
+   "BRA": 3.65,
+   "ESP": -1.77,
+   "ITA": 1.24
+  }
+ },
+ "students2012": {
+  "systems_with_smaller_file": {
+   "BRA": [
+    5506,
+    19204
+   ],
+   "ESP": [
+    10175,
+    25313
+   ],
+   "ITA": [
+    5495,
+    31073
+   ]
+  },
+  "n_same": 38
+ },
+ "cps2015": {
+  "n": 50,
+  "equal_after_rounding": 50,
+  "max_abs_diff": 0.498
+ },
+ "cmps2025": {
+  "n": 83,
+  "max_abs_diff": 0.003
+ },
+ "betik_sha256": "d0c7c51277be219ba746eb456171bbed61f8fed1295681e8ad98c906cf84ff75"
+}
