@@ -1,0 +1,9 @@
+set,audit,d80_change,d80_level,diff,lo95,hi95,share_positive,n_undefined
+ortak25,uncond_pts,35.0,21.0,14.0,-7.0,27.0,0.773924406915963,52
+ortak25,uncond_rmse,52.0,21.0,31.0,-4.0,inf,0.9202052726906822,62
+ortak25,cond_press_pts,42.0,21.0,21.0,-13.0,54.0,0.8452071242745648,6
+ortak25,cond_press_rmse,78.0,21.0,57.0,1.0,inf,0.9755778894472362,50
+ortak47,uncond_pts,34.0,42.0,-8.0,-18.0,13.0,0.2791,0
+ortak47,uncond_rmse,37.0,42.0,-5.0,-14.0,19.0,0.4823,0
+ortak47,cond_press_pts,44.0,42.0,2.0,-12.0,32.0,0.6438,0
+ortak47,cond_press_rmse,48.0,42.0,6.0,-7.0,inf,0.8561,0

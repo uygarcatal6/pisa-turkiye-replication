@@ -1,0 +1,9 @@
+{
+ "seed": 20261223,
+ "B": 10000,
+ "alpha": 0.1,
+ "betik_sha256": "7de95287d737a66747b1bb2cea859f82554ed19fa6a7cfcafa48f3b36fe3435d",
+ "onbelirleme_sha256": "e98978709b1453cf76f502606adb412296dfac536718dbade44ab74391b49808",
+ "kapilar": "1 eğriler betik 71 = betik 75; 2 bütün katılımcı eşikleri al_thresholds.csv; 3 RMSE al_fixed_set.csv; 4 koşullu denetim = ΔI regresyonu: geçti",
+ "sure_s": 270
+}

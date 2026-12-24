@@ -1,0 +1,6 @@
+comparison,d80_a,d80_b,diff,lo95,hi95,share_positive,n_undefined
+"2012 - ort(2003, 2015, 2025), 25 sistem",29.0,20.0,9.0,-7.0,34.66666666666667,0.8724872487248725,1
+"yenilikçi - kiyas_math, koşullu, puan",44.0,16.0,28.0,12.0,49.0,0.9998,0
+"yenilikçi - kiyas_reading, koşullu, puan",44.0,20.0,24.0,11.0,48.0,0.9998,0
+"yenilikçi - kiyas_science, koşullu, puan",44.0,15.0,29.0,14.0,51.0,1.0,0
+"yenilikçi - ort(üç alan), koşullu, puan",44.0,17.0,27.0,13.333333333333332,48.66666666666667,1.0,0

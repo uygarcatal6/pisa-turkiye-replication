@@ -46,14 +46,16 @@ which now resolve relative to the repository. SHA-256 values quoted in the notes
 | Path | What |
 | :--- | :--- |
 | `analysis/ONBELIRLEME_DENETIM_SINIRLARI_2026-12-23.md` | Plan of these analyses, blocks A to G (in Turkish). Blocks were added one at a time; the choices of each were fixed in writing before it was run, with the results of the earlier blocks known. |
-| `analysis/71_…` to `analysis/76_…` | Injection test and thresholds (71), fixed sets and genuine gains (71b), figures (72), checks of the transfer slope, of the flagging rule, and of the 2012 comparison with Shanghai included (73), checks against published means (74), bootstrap intervals of the thresholds (75, 75b), and two checks added after a recomputation with separate code (76). |
+| `analysis/ONBELIRLEME_BASVURU_KUMESI_2026-12-23.md` | Plan of blocks H and I (in Turkish), written the same day after a review of a draft: fixed sets of systems, the threshold rule, scenarios of genuine gains, and a repeated domain. |
+| `analysis/71_…` to `analysis/79_…` | Injection test and thresholds (71), fixed sets and genuine gains (71b), figures (72), checks of the transfer slope, of the flagging rule, and of the 2012 comparison with Shanghai included (73), checks against published means (74), bootstrap intervals of the thresholds (75, 75b), two checks added after a recomputation with separate code (76), thresholds in fixed sets of systems with the threshold rule, the scenarios, and the repeated domain (77), system-level detail for the figures (78), and two comparisons repeated in identical systems, the 2022 result and change against level audits, for which there is no written plan (79). |
 | `analysis/RESULTS_DENETIM_SINIRLARI.md` | Summary of the results (in Turkish). |
 | `data/derived/audit_limits/` | Output of these scripts. |
 | `data/derived/cache/e1_boot_inputs_2015.csv`, `…_2025.csv` | Country means, standard errors, and error correlations read by script 71. |
 
-Scripts 71, 71b, 72, 73, 75, 75b, and 76 need only the files in this repository; run them in the order 71, 71b, 73, 75, 75b, 76, 72
-(script 75 with `--B 10000`, about 10 minutes on eight cores; script 72 takes an output folder as its argument).
-Script 74 also needs the OECD's public-use files of 2012.
+Scripts 71 to 73 and 75 to 79 need only the files in this repository; run them in the order 71, 71b, 73, 75, 75b, 76, 77, 78, 79, 72
+(scripts 75 and 77 with `--B 10000`, about 10 and 5 minutes on eight cores; script 72 takes an output folder as its argument).
+Script 74 also needs the OECD's public-use files of 2012. The checksum of the plan stored in `al_refset_boot.json` is that of the
+original; the copy here was edited for anonymity and has a different one.
 
 ## Small cells
 

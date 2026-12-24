@@ -1,0 +1,50 @@
+{
+ "seed": 20261223,
+ "B": 10000,
+ "alpha": 0.1,
+ "betik_sha256": "b2ca05315efda722f73d9f4f26b3bfdf08ff2b16e775910a659ec8b21281606d",
+ "durum": "sonradan; önceden yazılmış plan yok",
+ "ortak19": [
+  "AUS",
+  "BEL",
+  "BRA",
+  "CAN",
+  "CZE",
+  "DEU",
+  "DNK",
+  "ESP",
+  "FIN",
+  "FRA",
+  "HKG",
+  "HUN",
+  "ITA",
+  "KOR",
+  "MAC",
+  "NLD",
+  "PRT",
+  "SVK",
+  "URY"
+ ],
+ "oran": {
+  "ortak19": {
+   "error_2022_over_mean_of": [
+    2003,
+    2015,
+    2025
+   ],
+   "ratio": 3.5882834375731916,
+   "lo95": 1.1717248395983535,
+   "hi95": 16.4109696028078
+  },
+  "ortak38": {
+   "error_2022_over_mean_of": [
+    2015,
+    2025
+   ],
+   "ratio": 2.1789178106063933,
+   "lo95": 1.326385489208493,
+   "hi95": 3.373852876053136
+  }
+ },
+ "sure_s": 88
+}
