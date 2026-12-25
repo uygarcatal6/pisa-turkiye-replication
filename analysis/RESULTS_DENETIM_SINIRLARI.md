@@ -1,6 +1,6 @@
-# RESULTS — Yenilikçi alan denetiminin sınırları (blok A–J)
+# RESULTS — Yenilikçi alan denetiminin sınırları (blok A–K)
 
-23 Ara 2026 · betikler `71`, `71b`, `73`, `74`, `75`, `75b`, `76`, `77`, `78`, `79` (şekiller `72`) · planlar `analysis/ONBELIRLEME_DENETIM_SINIRLARI_2026-12-23.md` (A–G) ve `analysis/ONBELIRLEME_BASVURU_KUMESI_2026-12-23.md` (H, I); J'nin planı yok · çıktı `data/derived/audit_limits/`
+23 Ara 2026, §12 25 Ara 2026 · betikler `71`, `71b`, `73`, `74`, `75`, `75b`, `76`, `77`, `78`, `79`, `80` (şekiller `72`) · planlar `analysis/ONBELIRLEME_DENETIM_SINIRLARI_2026-12-23.md` (A–G) ve `analysis/ONBELIRLEME_BASVURU_KUMESI_2026-12-23.md` (H, I); J'nin ve K'nin planı yok · çıktı `data/derived/audit_limits/`
 
 **Durum:** hepsi Türkiye sonuçları görüldükten sonra tasarlandı (sonradan). Her blok kendi koşusundan önce, bir önceki bloğun sonucu görüldükten sonra yazıldı. Bu dosyadaki sayılar (§9 dışında) `data/derived/audit_limits/` altındaki çıktılardandır.
 
@@ -151,3 +151,17 @@ Kümeyi sabitlemek tek başına yetmiyor: 47 sistemde Δ80 2015'te 24, 2025'te 4
 **Değişim eksi düzey (2025), Δ80 farkı, eşlemeli çekilişler.** 25 sistem (dört döngü): koşulsuz puan 14 [−7; 27], koşullu puan 21 [−13; 54]; 47 sistem (2015, 2025): koşulsuz puan −8 [−18; 13], koşullu puan 2 [−12; 32]. Dört aralık da sıfırı kapsıyor: aynı sistemlerde değişim denetiminin düzey denetiminden daha çok puan istediği gösterilmiş değil.
 
 **Doğrulama.** Bu bölümün sayıları da, betikler ve çıktılar görülmeden, ayrı yazılmış bir kodla (bu depoda değil) ham tablolardan yeniden hesaplandı (23 Ara 2026). 112 nokta değerinin hepsi aynı çıktı. Eşiklerin ve farkların 64 aralık sınırı (yeniden hesapta B = 2.000) en çok 3 puan, 2022 oranının sınırları en çok %14 farklıydı.
+
+## 12. 47 sistemde eşik neden yükseliyor (K; betik 80)
+
+Önceden yazılmış plan yok; 25 Ara 2026'da, öteki bütün sonuçlar görüldükten sonra eklendi. Betimsel: aralık ya da sınama yok. Hatlar 47 sistemle; düzey denetiminin Δ80'i 24 puandan 42'ye çıkıyor (§10).
+
+| Sistemler | n | Artıkların kareort. kökü, 2015 | 2025 | En alttaki artık, 2015 | 2025 |
+| :--- | ---: | ---: | ---: | :--- | :--- |
+| 25 sistem (dört döngü) | 25 | 10,3 | 11,1 | ITA −16,4 | TUR −33,2 |
+| Öteki 22 sistem | 22 | 10,7 | 16,1 | LTU −17,4 | MNE −32,0 |
+| 47 sistem | 47 | 10,5 | 13,7 | LTU −17,4 | TUR −33,2 |
+
+Hata en çok 22 sistemde büyüyor. 2025'te 5 sistem hattın 25 puandan fazla altında (TUR −33,2, MNE −32,0, HRV −28,9, BRA −27,4, ISR −25,9); 2015'te böyle bir sistem yok (en alttaki LTU −17,4). En alttaki %10 dört sistemdir; bu yüzden bir başka sistemin işaretlenmesi için 2025'te çok daha fazla düşmesi gerekir.
+
+**Doğrulama.** Bu bölümün sayıları da, betik ve çıktısı görülmeden, ayrı yazılmış bir kodla (bu depoda değil) yeniden hesaplandı (25 Ara 2026). Altı kare ortalama kökü, 2025'te hattın 25 puandan fazla altında kalan beş sistem ve 2015'in en alttaki artığı aynı çıktı; 94 artığın farkı 10⁻¹²'nin altında.
